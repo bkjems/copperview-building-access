@@ -31,7 +31,7 @@ test.describe('Form filling and auto-select', () => {
   test('ward dropdown has all 9 wards plus placeholder', async ({ page }) => {
     const options = page.locator('#ward option');
     await expect(options).toHaveCount(10);
-    await expect(options.first()).toHaveText('-- Select Ward --');
+    await expect(options.first()).toHaveText('-- Select your Ward --');
   });
 
   test('selecting building_access shows name, email, and accessInfo fields', async ({ page }) => {
