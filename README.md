@@ -35,7 +35,7 @@ var CONFIG = {
 ## Features
 
 - **Request type dropdown** — dynamically shows/hides fields based on selection
-- Building scheduler approval reminder for Building Access requests
+- Building scheduler approval for Building Access requests — shows a reminder, asks a required Yes/No question, and warns if the answer is No
 - Dark/light mode toggle
 - Input length limits (Name: 100, Email: 254)
 - Whitespace trimming on text inputs
