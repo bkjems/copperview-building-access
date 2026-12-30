@@ -1,7 +1,7 @@
 # Copperview Temporary Building Access Form
 <!-- cSpell:ignore Copperview -->
 
-A web form for requesting temporary building access for church buildings. Hosted on GitHub Pages with a Google Apps Script backend for email notifications.
+A web form for requesting temporary building access for church buildings. Hosted on GitHub Pages.
 
 ## How It Works
 
