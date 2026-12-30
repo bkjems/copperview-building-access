@@ -40,7 +40,7 @@ var CONFIG = {
 - Input length limits (Name: 100, Email: 254)
 - Whitespace trimming on text inputs
 - Submit button disabled during submission to prevent duplicates
-- Success message auto-clears after 7 seconds
+- Success message has a Close button with a countdown, and closes on its own after 15 seconds
 - Cancel confirmation when form has data — resets to initial view
 - Scroll to error/success messages on mobile
 - Browser autofill styled to match dark/light theme
