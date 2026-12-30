@@ -1,7 +1,7 @@
 # Copperview Temporary Building Access Form
 <!-- cSpell:ignore Copperview -->
 
-A web form for requesting temporary building access for church buildings. Hosted on GitHub Pages with a Google Apps Script backend for email notifications.
+A web form for requesting temporary building access for church buildings. Hosted on GitHub Pages.
 
 ## How It Works
 
@@ -9,8 +9,7 @@ A web form for requesting temporary building access for church buildings. Hosted
 2. Based on the request type, the appropriate fields are shown:
    - **Building Access** — name, email, and free-text information (dates, times, purpose)
    - **Schedule Building Lockup** — bulk information textarea (name, email, date range)
-3. Form submits data to a Google Apps Script backend
-4. Apps Script sends an email notification to the building manager
+3. Form submits the request, and an email notification is sent to the building manager
 
 ## Configuration
 
